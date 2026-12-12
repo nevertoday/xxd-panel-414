@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 414｜Picture-Diary Line Drawing: keeps the photograph in the upper half and turns its subject and action into a childlike Korean picture-diary drawing below, using rounded, naive forms, lightly wavering marker outlines, small black fills and floating comic marks on pure white. A hand-drawn frame, date and weather line, ruled diary sentence and drawing share one pen; the subject sits centrally with balanced side-by-side forms, and the page is black and white with narrow margins. The diary sentence records a concrete object or action in any language; Chinese, when used, is in simplified characters. Outputs PNG top-bottom comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-414 or asks for a monochrome picture-diary line drawing from a photo.",
+  "short_description": "线描日记：把照片里的主体和动作画成黑白童趣绘图日记",
+  "zh-CN": {
+    "name": "线描日记",
+    "tagline": "照片留在上方，下方把主体和动作画成黑白绘图日记。",
+    "look": "上半保留原照片的真实样子。下半在纯白底上用粗细均匀、微微颤动的黑色线条，把主体和动作概括成圆头圆身的稚拙大形，局部涂黑，周围点缀漂浮的小符号；形体只画外轮廓，里面留白。手绘边框、格线、字和画像由同一支笔画出，主体居中并排，画面上下写有日期、天气和一句记录具体物件或动作的日记，四周留窄边。",
+    "traits": [
+      "黑白线描",
+      "圆头圆身形体",
+      "微颤粗线",
+      "手绘日记边框",
+      "日期天气与日记句"
+    ],
+    "good": [
+      "动作清楚的单人照片：揉面、吹泡泡、跳舞",
+      "轮廓分明的动物、花草或食物：抬头的狗、向日葵、果盘",
+      "主体和动作容易一眼看懂的日常场景：骑车、扬帆、做饭"
+    ],
+    "poor": [
+      "主体太多或动作关系复杂的拥挤场景",
+      "需要保留照片色彩、细节或写实质感的需求",
+      "要求彩色填满形体、复杂阴影或无边框版式的需求"
+    ]
+  },
+  "en": {
+    "name": "Picture-Diary Lines",
+    "tagline": "Keeps the photo above and draws its subject and action as a monochrome picture diary below.",
+    "look": "The upper half keeps the photograph's true look. Below, even, slightly wavering black marker lines simplify the subject and action into naive round-headed, round-bodied forms on pure white, with small solid fills and floating comic marks; forms are outlined and left open inside. A hand-drawn frame, ruled lines, lettering and picture share one pen, with the subject centred in balanced side-by-side forms. The page carries a date and weather line above and a plain diary sentence about a concrete object or action below, with narrow margins.",
+    "traits": [
+      "Monochrome line drawing",
+      "Rounded naive figures",
+      "Wavering marker outlines",
+      "Hand-drawn diary frame",
+      "Date, weather and diary line"
+    ],
+    "good": [
+      "A person doing a clear action: kneading dough, blowing bubbles, dancing",
+      "Distinct animals, flowers or food: a dog looking up, a sunflower, a fruit bowl",
+      "Everyday scenes with an easy-to-read subject and action: cycling, sailing, cooking"
+    ],
+    "poor": [
+      "Crowded scenes with many subjects or complex interactions",
+      "Requests to preserve photo colour, detail or realistic texture",
+      "Requests for coloured filled forms, complex shading or a frameless layout"
+    ]
+  },
+  "ja": {
+    "name": "線描日記",
+    "tagline": "上には写真を残し、下には主体と動作を白黒の絵日記として描きます。",
+    "look": "上半分には写真らしい姿がそのまま残ります。下半分は純白の地に、均一で少し揺れる太い黒線を使い、主体と動作を丸い頭と体の素朴な大きな形にまとめます。一部を黒く塗り、周りに小さな漫画記号を浮かべ、形の内側は白く残します。枠、罫線、文字、絵は同じペンで描かれ、主体は中央に並びます。上には日付と天気、下には具体的な物や動作を記す短い日記文が入り、余白は狭めです。",
+    "traits": [
+      "白黒の線描",
+      "丸い素朴な形",
+      "揺らぎのある太線",
+      "手描きの絵日記枠",
+      "日付・天気・日記文"
+    ],
+    "good": [
+      "動作が分かりやすい一人の写真：生地をこねる、シャボン玉を吹く、踊る",
+      "輪郭のはっきりした動物、花、食べ物：見上げる犬、ひまわり、果物の皿",
+      "主体と動作がすぐ伝わる日常の場面：自転車、帆船、料理"
+    ],
+    "poor": [
+      "人数が多く、関係や動きが複雑な場面",
+      "写真の色や細部、写実的な質感を残したい場合",
+      "形を色で塗る、複雑な陰影、枠なしの構成を求める場合"
+    ]
+  },
+  "ko": {
+    "name": "선묘 일기",
+    "tagline": "사진은 위에 남기고, 아래에는 주체와 동작을 흑백 그림일기로 그립니다.",
+    "look": "위쪽 절반은 사진의 실제 모습을 그대로 유지합니다. 아래쪽은 순백 바탕에 굵기가 고른 검은 마커 선을 약간 흔들리게 그려 주체와 동작을 둥근 머리와 몸의 순진한 큰 형태로 단순화합니다. 일부는 검게 채우고 주변에는 작은 만화 기호를 띄우며, 형태 안쪽은 비워 둡니다. 손으로 그린 테두리와 줄, 글자와 그림은 한 자루 펜으로 그린 듯하고 주체는 중앙에 나란히 놓입니다. 위에는 날짜와 날씨, 아래에는 구체적인 사물이나 동작을 적은 담백한 일기 문장이 들어가며 여백은 좁습니다.",
+    "traits": [
+      "흑백 선묘",
+      "둥글고 소박한 형태",
+      "살짝 흔들리는 굵은 선",
+      "손그림 일기 테두리",
+      "날짜·날씨·일기 문장"
+    ],
+    "good": [
+      "동작이 분명한 한 사람 사진: 반죽하기, 비눗방울 불기, 춤추기",
+      "윤곽이 뚜렷한 동물·꽃·음식: 올려다보는 개, 해바라기, 과일 그릇",
+      "주체와 동작이 쉽게 읽히는 일상 장면: 자전거 타기, 돛단배, 요리"
+    ],
+    "poor": [
+      "주체가 많거나 서로의 움직임이 복잡한 붐비는 장면",
+      "사진의 색과 세부 묘사, 사실적인 질감을 보존하려는 요청",
+      "형태를 색으로 채우거나 복잡한 명암, 테두리 없는 구성을 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "يوميات الخط",
+    "tagline": "يُبقي الصورة في الأعلى ويرسم موضوعها وحركتها في الأسفل كصفحة يوميات بالأبيض والأسود.",
+    "look": "يحتفظ النصف العلوي بالمظهر الفوتوغرافي الأصلي. وفي الأسفل، تختزل خطوط سوداء سميكة متساوية ومتعرجة قليلاً الموضوع والحركة إلى أشكال كبيرة ساذجة ذات رؤوس وأجسام مستديرة على أرضية بيضاء صافية؛ تُملأ أجزاء صغيرة بالأسود وتطفو حولها رموز هزلية، بينما تبقى الأشكال محددة من الخارج وفارغة من الداخل. يُرسم الإطار والخطوط المسطرة والحروف والصورة بالقلم نفسه، ويتمركز الموضوع في أشكال متوازنة جنباً إلى جنب. يظهر في الأعلى سطر للتاريخ والطقس، وفي الأسفل جملة يومية بسيطة تسجل شيئاً ملموساً أو حركة، مع هوامش ضيقة.",
+    "traits": [
+      "رسم خطي أحادي اللون",
+      "أشكال مستديرة بسيطة",
+      "خطوط marker متعرجة",
+      "إطار يوميات مرسوم باليد",
+      "التاريخ والطقس وجملة يومية"
+    ],
+    "good": [
+      "صورة لشخص واحد بحركة واضحة: عجن العجين، نفخ الفقاعات، الرقص",
+      "حيوان أو زهرة أو طعام ذو محيط واضح: كلب يرفع رأسه، دوار الشمس، طبق فاكهة",
+      "مشهد يومي يسهل فهم موضوعه وحركته: ركوب الدراجة، الإبحار، الطهي"
+    ],
+    "poor": [
+      "مشاهد مزدحمة بعناصر كثيرة أو تفاعلات معقدة",
+      "طلبات الحفاظ على ألوان الصورة أو تفاصيلها أو ملمسها الواقعي",
+      "طلبات لتلوين الأشكال أو إضافة ظلال معقدة أو إزالة الإطار"
+    ]
+  }
+}

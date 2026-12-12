@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 414"
+  short_description: "线描日记：把照片里的主体和动作画成黑白童趣绘图日记"
+  default_prompt: "Use $xxd-panel-414 to turn my photo into Picture-Diary Lines artwork."
