@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 414｜Picture-Diary Line Drawing: keeps the photograph in the upper half and turns its subject and action into a childlike Korean picture-diary drawing below, using rounded, naive forms, lightly wavering marker outlines, small black fills and floating comic marks on pure white. A hand-drawn frame, date and weather line, ruled diary sentence and drawing share one pen; the subject sits centrally with balanced side-by-side forms, and the page is black and white with narrow margins. The diary sentence records a concrete object or action in any language; Chinese, when used, is in simplified characters. Outputs PNG top-bottom comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-414 or asks for a monochrome picture-diary line drawing from a photo.",
-  "short_description": "线描日记：把照片里的主体和动作画成黑白童趣绘图日记",
+  "short_description": "粗黑线方框·马克笔线描·看图写话本：把照片里的主体和动作画成黑白童趣绘图日记",
   "zh-CN": {
-    "name": "线描日记",
+    "name": "粗黑线方框·马克笔线描·看图写话本",
+    "old_name": "线描日记",
+    "open": "像小学生用黑水彩笔交的看图写话，圆滚滚的简笔画挤满白框，顶上记着日期和天气，底下还抄了一句大白话。",
+    "points": [
+      {
+        "title": "一双手长出丸子头",
+        "text": "揉面团那张的黑底里有一双沾粉的手，没拍到脸。下半截却添出个丸子头女孩，头边飘着爱心。暗沉的手艺活和稚气的笑脸凑在一块，正经劲儿当场破功。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "骑车背影还在哼歌",
+        "text": "发颤的粗黑笔边勾出逆光骑单车的背影，帽子右边飘着音符。白路面上散着几道短杠。就凭轮廓外这几笔，定格的骑车人就像还在哼着歌往前蹬。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "提示词里的「漂浮漫符」，就是主体外的爱心、音符和短线。它给留白线稿补动静。写提示词先定粗黑勾边和内部留白，再加它。",
+    "trick_prompt": "纯白底黑白线描日记，主体圆头圆身，发颤粗黑笔勾边并局部涂黑，外加漂浮漫符，框、字与画用同一支笔。",
+    "when": "日常小动作或物件的照片：厨房揉面、长街骑车、草地上的狗，或者桌上的水果。",
     "tagline": "照片留在上方，下方把主体和动作画成黑白绘图日记。",
     "look": "上半保留原照片的真实样子。下半在纯白底上用粗细均匀、微微颤动的黑色线条，把主体和动作概括成圆头圆身的稚拙大形，局部涂黑，周围点缀漂浮的小符号；形体只画外轮廓，里面留白。手绘边框、格线、字和画像由同一支笔画出，主体居中并排，画面上下写有日期、天气和一句记录具体物件或动作的日记，四周留窄边。",
     "traits": [
